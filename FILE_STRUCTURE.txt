@@ -1,0 +1,51 @@
+Project File Structure
+======================
+
+Root Files:
+- package.json
+- tsconfig.json
+- README.md
+- API_EXAMPLES.md
+- PROJECT_SUMMARY.md
+- .eslintrc.json
+- .prettierrc
+- .gitignore
+- .prettierignore
+
+Source Files (src/):
+├── index.ts (Main entry point)
+├── config/
+│   └── database.ts
+├── domain/
+│   ├── entities/
+│   │   ├── User.ts
+│   │   ├── ChatMessage.ts
+│   │   └── SubscriptionBundle.ts
+│   └── errors/
+│       └── AppError.ts
+├── chat/
+│   ├── controllers/
+│   │   └── ChatController.ts
+│   ├── repositories/
+│   │   ├── UserRepository.ts
+│   │   └── ChatMessageRepository.ts
+│   ├── services/
+│   │   └── ChatService.ts
+│   └── routes/
+│       └── chatRoutes.ts
+├── subscriptions/
+│   ├── controllers/
+│   │   └── SubscriptionController.ts
+│   ├── repositories/
+│   │   └── SubscriptionBundleRepository.ts
+│   ├── services/
+│   │   └── SubscriptionService.ts
+│   └── routes/
+│       └── subscriptionRoutes.ts
+├── middleware/
+│   └── errorHandler.ts
+└── scripts/
+    └── seed.ts
+
+Total: 25+ files created
+
